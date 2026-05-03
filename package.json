@@ -1,0 +1,25 @@
+{
+  "name": "calculator",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Cyberpunk dev utilities calculator for latency, throughput and system design metrics.",
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "coverage": "vitest run --coverage"
+  },
+  "devDependencies": {
+    "vitest": "^4.1.5"
+  },
+  "keywords": [
+    "typescript",
+    "calculator",
+    "dev-utilities",
+    "system-design",
+    "latency",
+    "throughput"
+  ],
+  "author": "Richard Wollyce",
+  "license": "MIT",
+  "type": "commonjs"
+}
