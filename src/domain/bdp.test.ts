@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { calcBdp } from './bdp';
+import { calcBdp } from "./bdp";
 
 describe("calcBdp", () => {
 	it("should calculate BDP in bits and bytes correctly", () => {
@@ -20,7 +20,7 @@ describe("calcBdp", () => {
 			calcBdp({
 				bandwidthMbps: 0,
 				rttMs: 5,
-			})
+			}),
 		).toThrow();
 	});
 
@@ -29,7 +29,7 @@ describe("calcBdp", () => {
 			calcBdp({
 				bandwidthMbps: 100,
 				rttMs: 0,
-			})
+			}),
 		).toThrow();
 	});
 });
